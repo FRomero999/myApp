@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <h1><%= title %></h1>
+    <p>Welcome to <%= title %></p>
+    <p>Hola a <%= nombre %> </p>
+    <h2>Listado de Alumnos</h2>
+    <ul>
+      <% alumnos.forEach(function(alumno) { %>
+        <li><%= alumno.nombre %> - <%= alumno.edad %> años</li>
+      <% }); %>
+    </ul> 
+
+  </body>
+</html>
