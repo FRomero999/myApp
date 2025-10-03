@@ -9,11 +9,22 @@
     <p>Welcome to <%= title %></p>
     <p>Hola a <%= nombre %> </p>
     <h2>Listado de Alumnos</h2>
-    <ul>
-      <% alumnos.forEach(function(alumno) { %>
-        <li><%= alumno.nombre %> - <%= alumno.edad %> años</li>
-      <% }); %>
-    </ul> 
+    <table class="alumnos-table">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Edad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% alumnos.forEach(function(alumno) { %>
+          <tr>
+            <td><%= alumno.nombre %></td>
+            <td><%= alumno.edad %> años</td>
+          </tr>
+        <% }); %>
+      </tbody>
+    </table> 
 
   </body>
 </html>
